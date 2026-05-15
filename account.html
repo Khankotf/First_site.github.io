@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Личный кабинет - iSpace</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="shop.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="iSpace на главную">
+      <span class="brand-mark">iS</span>
+      <span>iSpace</span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="delivery.html">Доставка</a>
+      <a href="account.html" class="active">Кабинет</a>
+      <a class="cart-link" href="cart.html" aria-label="Корзина">
+        <span class="icon-bag" aria-hidden="true"></span>
+        <span>Корзина</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <p class="eyebrow">Личный кабинет</p>
+      <h1>История заказов</h1>
+      <p>Здесь отображаются оформленные заказы и их текущие статусы.</p>
+    </section>
+
+    <section class="account-layout">
+      <aside class="account-panel">
+        <h2>Покупатель</h2>
+        <p>Следите за подтверждением, подготовкой и получением заказов в одном месте.</p>
+      </aside>
+      <div class="orders-list" data-orders-list></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>iSpace, интернет-магазин техники Apple.</p>
+    <a href="catalog.html">Каталог</a>
+    <a href="cart.html">Корзина</a>
+  </footer>
+</body>
+</html>
